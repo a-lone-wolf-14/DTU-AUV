@@ -117,6 +117,13 @@ const TEAM_MEMBERS = [
     image: "assets/images/Team Members/Software/Suyash.jpg"
   },
   {
+    id: "azhar-jawed",
+    name: "Azhar Jawed",
+    role: "Research & Development Executive",
+    email: "azharjawed23773@gmail.com",
+    image: "assets/images/Team Members/Research & Development/Azhar_Jawed.webp"
+  },
+  {
     id: "abhimanyu-gupta",
     name: "Abhimanyu Gupta",
     role: "Embedded Executive",
@@ -248,13 +255,6 @@ const TEAM_MEMBERS = [
     role: "Corporate Executive",
     email: "email@few.io",
     image: "assets/images/Team Members/Corporate/Muaz.webp"
-  },
-  {
-    id: "azhar-jawed",
-    name: "Azhar Jawed",
-    role: "Research & Development Executive",
-    email: "azharjawed23773@gmail.com",
-    image: "assets/images/Team Members/Research & Development/Azhar_Jawed.webp"
   },
   /* ---- Add new members below this line ----
 
