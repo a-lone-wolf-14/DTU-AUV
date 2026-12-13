@@ -249,6 +249,13 @@ const TEAM_MEMBERS = [
     email: "email@few.io",
     image: "assets/images/Team Members/Corporate/Muaz.webp"
   },
+  {
+    id: "azhar-jawed",
+    name: "Azhar Jawed",
+    role: "Research & Development Executive",
+    email: "azharjawed23773@gmail.com",
+    image: "assets/images/Team Members/Research & Development/Azhar_Jawed.webp"
+  },
   /* ---- Add new members below this line ----
 
   {
